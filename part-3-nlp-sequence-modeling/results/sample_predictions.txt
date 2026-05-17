@@ -1,0 +1,6 @@
+Customer Message,Actual Sentiment,Predicted Sentiment
+I need information about the payment process. My ticket number is 78732. Please respond as soon as possible.,neutral,neutral
+I need information about the payment process.,positive,positive
+The refund process was fast and convenient. I appreciate the quick response.,neutral,neutral
+My refund is still pending and this experience is frustrating. My ticket number is 33927.,negative,negative
+Please tell me how to update my account details.,negative,negative
